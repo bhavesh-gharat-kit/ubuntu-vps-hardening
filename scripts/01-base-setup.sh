@@ -8,7 +8,7 @@ set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -y
 apt-get upgrade -y
-apt-get install -y curl wget git ufw fail2ban unattended-upgrades \\
+apt-get install -y curl wget git ufw fail2ban unattended-upgrades \
   htop unzip ca-certificates apt-listchanges
 
 timedatectl set-timezone "${TZ_NAME:-UTC}"
