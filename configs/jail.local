@@ -1,0 +1,13 @@
+[DEFAULT]
+bantime  = 1h
+findtime = 10m
+maxretry = 4
+# Escalate repeat offenders
+bantime.increment = true
+bantime.factor    = 2
+bantime.maxtime   = 4w
+backend = systemd
+
+[sshd]
+enabled = true
+mode    = aggressive
